@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>❥点击❥(</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #1d2671, #c33764);
+      font-family: Arial, sans-serif;
+      color: white;
+    }
+
+    .box {
+      text-align: center;
+      background: rgba(0,0,0,0.4);
+      padding: 40px;
+      border-radius: 16px;
+    }
+
+    #text {
+      font-size: 24px;
+      margin-bottom: 20px;
+    }
+
+    button {
+      padding: 12px 24px;
+      font-size: 18px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box">
+    <div id="text">点击按钮立即了解你的小宝贝宁宸giegie</div>
+    <button onclick="changeText()">❥立即点击❥</button>
+  </div>
+
+  <script>
+    function changeText() {
+      document.getElementById("text").innerText = "全国可飞宁宸大王，男同魅魔加v nc555nc123";
+    }
+  </script>
+
+</body>
+</html>
